@@ -1,0 +1,6 @@
+{
+  "name": "កូនឆ្លាត",
+  "description": "កម្មវិធីរៀនអក្សរខ្មែរសម្រាប់កុមារ ប្រកបដោយភាពរីករាយ និងឆ្លាតវៃ។",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
